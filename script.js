@@ -276,8 +276,6 @@ document.querySelectorAll("[data-product-image]").forEach((img) => {
     () => {
       if (img.getAttribute("src") === caminho) {
         img.alt = "Foto do produto";
-        const tag = img.parentElement.querySelector(".photo-tag");
-        if (tag) tag.hidden = true;
       }
     },
     { once: true },
